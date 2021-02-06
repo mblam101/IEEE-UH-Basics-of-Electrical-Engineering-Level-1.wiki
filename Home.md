@@ -6,9 +6,12 @@ Welcome to the Power Supply module! In this section, you may be learning a lot o
 
 Let’s start off by talking about Voltage, Current, and Resistance (or Impedance). Think about electricity as a water pipe. The current is the amount of water that moves through the pipe. The higher the current, the faster the water in the pipe, the more water that is moving through the pipe. The voltage represents the water pressure. If the pressure is high, then the water will try to move faster. Finally, the resistance is the size of the pipe. If the pipe is very narrow, then it will be harder to  push water through, and even with a high pressure(voltage) the amount of water coming out will be less.  
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.com%2FElectricity-Explained-Levi-Magnusson%2Fdp%2FB088N7YX5J&psig=AOvVaw3tjrVhKErHNCtZAlJTlZT_&ust=1612737415004000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNiUjZqp1u4CFQAAAAAdAAAAABAE)
+![](https://imgur.com/2fGOgQH)
+
 This relationship is known as Ohm’s Law.
+
 V=IR
+
 where V represents Voltage [Volts], I represents current [Amperes] and R represents Resistance [Ohms]
 Well, how do we push electricity through wires? Where does this voltage come from?
 A source of voltage in a circuit is referred to as a Voltage Source. They can look like a lot of different things in a circuit diagram, but the below 3 are the most common.
