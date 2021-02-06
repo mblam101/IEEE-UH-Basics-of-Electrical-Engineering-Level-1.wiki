@@ -6,7 +6,7 @@ Welcome to the Power Supply module! In this section, you may be learning a lot o
 
 Let’s start off by talking about Voltage, Current, and Resistance (or Impedance). Think about electricity as a water pipe. The current is the amount of water that moves through the pipe. The higher the current, the faster the water in the pipe, the more water that is moving through the pipe. The voltage represents the water pressure. If the pressure is high, then the water will try to move faster. Finally, the resistance is the size of the pipe. If the pipe is very narrow, then it will be harder to  push water through, and even with a high pressure(voltage) the amount of water coming out will be less.  
 
-![]([Imgur](https://i.imgur.com/2fGOgQH.png))
+[Imgur](https://i.imgur.com/2fGOgQH.png)
 
 This relationship is known as Ohm’s Law.
 
