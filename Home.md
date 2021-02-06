@@ -16,7 +16,7 @@ where V represents Voltage [Volts], I represents current [Amperes] and R represe
 Well, how do we push electricity through wires? Where does this voltage come from?
 A source of voltage in a circuit is referred to as a Voltage Source. They can look like a lot of different things in a circuit diagram, but the below 3 are the most common.
 
-  DC Voltage Source\t\t\t\t\tAC Voltage Source                               Battery         
+  DC Voltage Source`\t`AC Voltage Source                               Battery         
  ![](https://i.imgur.com/9UVxhWl.png)
 Voltage and Current Sources (Independent and Dependent Sources) - Tutorials | CircuitBread
 
