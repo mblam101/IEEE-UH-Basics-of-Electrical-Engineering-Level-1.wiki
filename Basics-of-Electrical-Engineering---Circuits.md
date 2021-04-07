@@ -83,7 +83,7 @@ The first circuit is very simple, it's just powering an LED. Since LEDs are diod
 
 \\LED Circuit
 
-Notice that there is a resistor in series with the LED. In forward bias (when the diode is letting current flow freely), the resistance across the LED is very small. This causes a very high current, which will quickly burn out the LED. The resistor in the circuit is used to decrease the current going through the LED.
+Notice that there is a resistor in series with the LED. In forward bias (when the diode is letting current flow freely), the resistance across the LED is very small. This causes a very high current, which will quickly burn out the LED. The resistor in the circuit is used to decrease the current going through the LED. Make sure you can properly build this circuit and make the LED light up before continuing.
 
 ## Second Circuit (same as the first?)
 
@@ -91,4 +91,4 @@ This second circuit is very similar, but the LED is in the wrong direction. The 
 
 \\LED Circuit in reverse bias
 
-
+Here, the LED won't light up, and if you could measure the  current through the LED, you'd notice that there's almost no current flowing. This "valve" type of effect is an important quality of diodes, and one we'll be looking into much more soon.
