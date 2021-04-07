@@ -87,7 +87,7 @@ Notice that there is a resistor in series with the LED. In forward bias (when th
 
 ## Second Circuit (same as the first?)
 
-This second circuit is very similar, but the LED is in the wrong direction. The diode is in "reverse bias" which means that it is resisting the flow of current. 
+This second circuit is very similar, but the LED is in the wrong direction. The diode is in "reverse bias" which means that it is resisting the flow of current. Look back at the first image in the workshop and remember how voltage is the "force" that drives current flow. But in this case, it's more like the "resistance" has almost completely closed off the tube, making it very difficult for any current flow.
 
 \\LED Circuit in reverse bias
 
