@@ -75,4 +75,20 @@ Okay, that was a lot of information, and all of that's going to be useful later!
 
 # Application
 
-Okay, let’s use what we learned to build a famous circuit. It’s called a “Full-Bridge Rectifier”. Instead of using diodes, we’ll use LED’s so we can see the current flow through the circuit.
+Now it's time to put all that "book knowledge" to use. We're going to start off small, but by the end you'll have built a circuit 
+
+## First Circuit
+
+The first circuit is very simple, it's just powering an LED. Since LEDs are diodes, they only let current pass in one direction, so now's a good time for some trial and error. Below is the circuit schematic:
+
+\\LED Circuit
+
+Notice that there is a resistor in series with the LED. In forward bias (when the diode is letting current flow freely), the resistance across the LED is very small. This causes a very high current, which will quickly burn out the LED. The resistor in the circuit is used to decrease the current going through the LED.
+
+## Second Circuit (same as the first?)
+
+This second circuit is very similar, but the LED is in the wrong direction. The diode is in "reverse bias" which means that it is resisting the flow of current. 
+
+\\LED Circuit in reverse bias
+
+
